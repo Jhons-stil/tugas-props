@@ -1,14 +1,15 @@
+import "./Product.css"
 const Product = ({judul, penerbit, pengarang, gambar}) => {
     return(
-        <div>
-            <h3>{judul}</h3>
+        <div className="product">
+            <h2>{judul}</h2>
             <img src={gambar} alt="" />
             <ul>
                 <li>Judul : {judul}</li>
                 <li>Pengarang : {pengarang}</li>
                 <li>Penerbit : {penerbit}</li>
             </ul>
-            <button>Lihat Buku</button>
+            <button className="btn">Lihat Buku</button>
         </div>
     )
 };

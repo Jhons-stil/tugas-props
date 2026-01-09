@@ -1,10 +1,16 @@
+import "./Header.css";
 const Header = () => {
-    return(
-        <nav>
-            <h1>Perpusdig</h1>
-            <h3>PerpusDig mendukung budaya membaca serta kegiatan belajar & mengajar Satukan akses untuk ribuan bacaan berkualitas dari ratusan penerbit dalam negeri dan luar negeri.</h3>
-        </nav>
-    )
+  return (
+    <div className="head">
+      <div className="kata">
+      <h1>Perpusdig</h1> 
+      <p>
+        PerpusDig adalah aplikasi perpustakaan digital yang memberikan akses kepada penggunanya untuk menjadi pengelola dan anggota perpustakaan. Bekerja sama dengan ratusan penerbit ternama, PerpusDig menyediakan ribuan koleksi bacaan digital berupa buku, majalah, dan koran. Layanan PerpusDig dapat diakses melalui perangkat smartphone berbasis iOS dan Android.
+      </p>
+      <img src="public/images/siswa.png" alt="" />
+      </div>
+    </div>
+  );
 };
 
-export default Header
+export default Header;

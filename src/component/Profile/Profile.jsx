@@ -1,6 +1,7 @@
+import "./Profile.css"
 const Profile = ({nama, alamat, Hobi, umur}) => {
     return(
-        <div>
+        <div className="profile">
             <h1>About me</h1>
             <ul>
                 <li>Nama : {nama}</li>
